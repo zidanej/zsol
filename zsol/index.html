@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ==================================================================
+     METADATA
+=================================================================== -->
+<title>ZSOL — Your Technology Partner | Web, App &amp; Data Science Studio</title>
+<meta name="description" content="ZSOL is a technology partner for websites, apps, and data-driven products — built faster and shaped smarter with AI woven into the workflow.">
+<meta name="theme-color" content="#FFFFFF">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+<!-- Open Graph / social sharing (add og:url and og:image once deployed) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZSOL — Your Technology Partner">
+<meta property="og:description" content="Websites, apps, customization, and data science — built faster and smarter with AI in the workflow.">
+
+<!-- Twitter / X card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ZSOL — Your Technology Partner">
+<meta name="twitter:description" content="Websites, apps, customization, and data science — built faster and smarter with AI in the workflow.">
+
+<!-- ==================================================================
+     FONTS
+     Space Grotesk  → display / headings
+     Inter          → body copy
+     JetBrains Mono → labels, tags, eyebrows (utility text)
+=================================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- ==================================================================
+     STYLES
+=================================================================== -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Global cursor glow — positioned/faded via js/main.js -->
+<div id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ==================================================================
+     NAVIGATION
+=================================================================== -->
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="#top" class="logo">
+      <img class="mark" src="assets/icons/zsol-mark.svg" alt="ZSOL symbol">
+      ZSOL
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">Start a project</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================================================================
+       1. HERO
+  ================================================================= -->
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-mark reveal" src="assets/icons/zsol-mark.svg" alt="ZSOL">
+      <div class="eyebrow reveal">AI-accelerated technology studio</div>
+      <h1 class="reveal">From idea to launch,<br>in a <span class="hl">straight line.</span></h1>
+      <p class="sub reveal">ZSOL is your technology partner for websites, apps, and data-driven products — built faster and shaped smarter with AI woven into the workflow, not bolted on as a buzzword.</p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">Start a project</a>
+        <a href="#work" class="btn btn-ghost">See our work</a>
+      </div>
+
+      <!-- Signature graphic: process traced in the shape of a "Z".
+           The line simply draws in once as it enters view, then stops. -->
+      <div class="zigzag-wrap reveal">
+        <svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Our process: Idea, Design, Build, Launch, traced as the shape of the letter Z">
+          <path id="zzPath" class="zz-path" d="M60,50 L840,50 L60,210 L840,210" />
+          <g>
+            <circle class="zz-node" cx="60" cy="50" r="6"/>
+            <text class="zz-label" x="60" y="30">Idea</text>
+
+            <circle class="zz-node" cx="840" cy="50" r="6"/>
+            <text class="zz-label" x="762" y="30">Design</text>
+
+            <circle class="zz-node" cx="60" cy="210" r="6"/>
+            <text class="zz-label" x="60" y="238">Build</text>
+
+            <circle class="zz-node" cx="840" cy="210" r="6"/>
+            <text class="zz-label" x="770" y="238">Launch</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       2. SERVICES
+  ================================================================= -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow reveal">What we do</div>
+        <h2 class="reveal">Four ways we build your product</h2>
+      </div>
+      <div class="services-grid">
+        <article class="card tilt reveal">
+          <div class="icon icon-1" aria-hidden="true">◨</div>
+          <h3>Website Development</h3>
+          <p>Marketing sites, storefronts, and web platforms — designed sharp, built fast, and shipped production-ready.</p>
+        </article>
+        <article class="card tilt reveal">
+          <div class="icon icon-2" aria-hidden="true">▣</div>
+          <h3>App Development</h3>
+          <p>Native-feeling iOS, Android, and cross-platform apps, from the first wireframe to your app-store launch.</p>
+        </article>
+        <article class="card tilt reveal">
+          <div class="icon icon-3" aria-hidden="true">↻</div>
+          <h3>Customization &amp; Upgrades</h3>
+          <p>Already have a site or app? We extend it — new features, redesigns, performance fixes, integrations.</p>
+        </article>
+        <article class="card tilt reveal">
+          <div class="icon icon-4" aria-hidden="true">◈</div>
+          <h3>Data Science &amp; AI</h3>
+          <p>Dashboards, forecasting models, and AI features that turn the data you already have into decisions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       3. APPROACH / PROCESS
+  ================================================================= -->
+  <section class="approach section-alt">
+    <div class="wrap">
+      <div class="approach-head">
+        <div class="eyebrow reveal">How we build</div>
+        <h2 class="reveal">AI does the heavy lifting. We do the thinking.</h2>
+      </div>
+      <div class="approach-grid">
+        <div class="approach-item acc-1 reveal">
+          <div class="num">01</div>
+          <h4>Faster prototyping</h4>
+          <p>AI-assisted scaffolding turns a brief into a working prototype in days, not weeks.</p>
+        </div>
+        <div class="approach-item acc-2 reveal">
+          <div class="num">02</div>
+          <h4>Design informed by data</h4>
+          <p>Layouts and flows get pressure-tested against real usage patterns before you ever see them.</p>
+        </div>
+        <div class="approach-item acc-3 reveal">
+          <div class="num">03</div>
+          <h4>Smarter QA</h4>
+          <p>Automated, AI-driven testing catches the edge cases a manual pass would miss.</p>
+        </div>
+        <div class="approach-item acc-4 reveal">
+          <div class="num">04</div>
+          <h4>Built to scale</h4>
+          <p>Every architecture decision accounts for where your product goes next, not just where it starts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       4. PORTFOLIO / PAST PROJECTS
+       NOTE: these are SAMPLE projects, not real client work.
+       See README "Placeholders" section before publishing.
+  ================================================================= -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow reveal">Past projects</div>
+        <h2 class="reveal">A few things we've shipped</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Orbital</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-1">Website</span>
+            <h3>Orbital — Storefront Relaunch</h3>
+            <p>Rebuilt a mid-market fashion retailer's storefront on a headless stack. Load time down 68%, checkout conversion up 24%.</p>
+          </div>
+        </article>
+
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Fernbank</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-2">App</span>
+            <h3>Fernbank Clinic — Booking App</h3>
+            <p>A booking and telehealth app for a multi-location clinic network. 4.8★ rating, 30,000+ bookings in year one.</p>
+          </div>
+        </article>
+
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Northline</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-4">Data Science</span>
+            <h3>Northline Freight — Forecasting</h3>
+            <p>A live shipment-delay forecasting model for a regional freight company. Late-delivery incidents down 41%.</p>
+          </div>
+        </article>
+
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Marlow</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-3">Customization</span>
+            <h3>Marlow &amp; Co — Site Modernization</h3>
+            <p>Migrated a decade-old site to a modern stack without losing SEO ranking. Organic traffic up 55%.</p>
+          </div>
+        </article>
+
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Hearth</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-2">App</span>
+            <h3>Hearth — Maker Marketplace</h3>
+            <p>A two-sided marketplace app connecting local makers with buyers. Live in 3 markets, 12,000+ active users.</p>
+          </div>
+        </article>
+
+        <article class="proj-card tilt reveal">
+          <div class="proj-thumb">
+            <span class="proj-thumb-name">Verdant</span>
+            <svg class="proj-thumb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </div>
+          <div class="proj-divider"></div>
+          <div class="proj-body">
+            <span class="proj-tag proj-tag-4">Data Science</span>
+            <h3>Verdant Analytics — Internal BI</h3>
+            <p>Replaced six spreadsheets with one live reporting dashboard for a sustainability consultancy.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       5. TESTIMONIALS
+       NOTE: these are SAMPLE testimonials, not real client quotes.
+       See README "Placeholders" section before publishing.
+  ================================================================= -->
+  <section id="testimonials" class="testimonials section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow reveal">Client testimonials</div>
+        <h2 class="reveal">What people say after launch</h2>
+      </div>
+
+      <div class="t-grid">
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"Z didn't just build our site, they rebuilt how we think about our own product. Every review call felt like talking to people who understood retail, not just code."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-1" aria-hidden="true">PN</div>
+            <div><div class="t-name">Priya Nair</div><div class="t-role">Founder, Orbital</div></div>
+          </div>
+        </article>
+
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"The forecasting model paid for itself in the first quarter. It's rare to find a team that speaks both 'data' and 'business' fluently."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-2" aria-hidden="true">DO</div>
+            <div><div class="t-name">Daniel Osei</div><div class="t-role">Operations Director, Northline Freight</div></div>
+          </div>
+        </article>
+
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"We had a rough idea and a tight runway. Z turned it into a working app in six weeks, and it hasn't stopped growing since."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-3" aria-hidden="true">MC</div>
+            <div><div class="t-name">Meera Chandran</div><div class="t-role">Co-founder, Hearth</div></div>
+          </div>
+        </article>
+
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"Patients actually use the app — that's the real win. It's fast, it's simple, and our front-desk calls dropped by half."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-4" aria-hidden="true">TW</div>
+            <div><div class="t-name">Tom Whitfield</div><div class="t-role">Clinic Director, Fernbank Clinic</div></div>
+          </div>
+        </article>
+
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"They moved us off a fragile old site without breaking a single thing we cared about. That kind of care is hard to find."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-1" aria-hidden="true">AB</div>
+            <div><div class="t-name">Aisha Bello</div><div class="t-role">Marketing Lead, Marlow &amp; Co</div></div>
+          </div>
+        </article>
+
+        <article class="t-card tilt reveal">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="t-quote">"Straightforward, sharp, and genuinely fast. Our internal dashboard went from concept to daily use in under a month."</p>
+          <div class="t-person">
+            <div class="t-avatar avatar-2" aria-hidden="true">RK</div>
+            <div><div class="t-name">Ravi Kapoor</div><div class="t-role">Head of Strategy, Verdant Analytics</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       6. CONTACT
+  ================================================================= -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info reveal">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Tell us what you're building.</h2>
+        <p>Share a few details about your project and we'll get back to you within one business day — no auto-replies, an actual person reads every message.</p>
+        <ul class="contact-list">
+          <li><span class="dot" aria-hidden="true"></span> zidanejawed3@gmail.com</li>
+          <li><span class="dot" aria-hidden="true"></span> linkedin.com/in/zidanej</li>
+        </ul>
+      </div>
+
+      <form id="contactForm" class="reveal">
+        <!-- Formspree config: sets the email subject line you receive -->
+        <input type="hidden" name="_subject" value="New project inquiry from Z website">
+        <!-- Formspree honeypot: bots fill this in, real users never see it -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="type">Project type</label>
+          <select id="type" name="type">
+            <option>Website</option>
+            <option>App</option>
+            <option>Customization / Upgrade</option>
+            <option>Data Science / AI</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="A few lines about what you're building and your timeline" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send message</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================================================================
+     FOOTER
+=================================================================== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="logo">
+          <img class="mark" src="assets/icons/zsol-mark.svg" alt="ZSOL symbol">
+          ZSOL
+        </div>
+        <p class="footer-tag">Your technology partner for websites, apps, and data-driven products — built faster with AI in the workflow.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Studio</h5>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#testimonials">Testimonials</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="#contact">Start a project</a>
+          <a href="mailto:zidanejawed3@gmail.com">zidanejawed3@gmail.com</a>
+          <a href="https://www.linkedin.com/in/zidanej/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZSOL. All rights reserved.</span>
+      <span>Built with an AI-assisted workflow.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================================================================
+     SCRIPTS
+=================================================================== -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>

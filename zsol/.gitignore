@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Dependencies & build output (not currently used, kept for future-proofing)
+node_modules/
+dist/
+build/
